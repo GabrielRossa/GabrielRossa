@@ -1,6 +1,6 @@
-# Gabriel Rossa ⚡
+# Gabriel Rossa
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=A78BFA&vCenter=true&width=520&height=40&lines=chronic+overthinker_;full-stack+%C2%B7+3d+printing+%C2%B7+robotics;computer+vision+%C2%B7+mechanics)](https://github.com/GabrielRossa)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=FB923C&vCenter=true&width=420&height=30&lines=chronic+overthinker_;full-stack+%C2%B7+3d+printing+%C2%B7+robotics;computer+vision+%C2%B7+mechanics)](https://github.com/GabrielRossa)
 
 **🇧🇷** Dev full-stack na **WakeComex**: APIs em NestJS, front em React, automação em Python, deploy na AWS e Cloudflare.
 Fora da tela, o código vai pro mundo físico: impressão 3D, robótica, mecânica e visão computacional.
