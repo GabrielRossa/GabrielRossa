@@ -26,7 +26,7 @@ If something can be built, tracked or automated with code, I've probably already
 
 ### 🛠️ Stack
 
-[![Stack](https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,python,java,kotlin,lua,tailwind,firebase,git)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,python,java,tailwind,git)](https://skillicons.dev)
 
 ### 🌐 Onde me achar · Find me
 
