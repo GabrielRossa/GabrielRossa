@@ -1,16 +1,19 @@
-# Oi, eu sou o Gabriel 👋
+# Gabriel Rossa ⚡
 
-**🇧🇷 Português**
+**🇧🇷** Dev na **WakeComex**. Construo sistemas de ponta a ponta: APIs em NestJS, interfaces em React, automações em Python e infra na AWS e Cloudflare.
+Processo manual vira código. Ferramenta que não existe, eu construo.
 
-Dev na **WakeComex** e o tipo de pessoa que não consegue ver um processo manual sem pensar em como automatizar.
-Sou apaixonado por tecnologia em todas as formas: de apps web e serviços backend a impressoras 3D, música e games.
-Se dá pra construir, medir ou automatizar com código, provavelmente eu já abri um editor pra isso.
+**🇺🇸** Developer at **WakeComex**. I build systems end to end: NestJS APIs, React frontends, Python automation and infra on AWS and Cloudflare.
+Manual processes become code. Tools that don't exist get built.
 
-**🇺🇸 English**
-
-Developer at **WakeComex**, and the kind of person who can't see a manual process without wondering how to automate it.
-I love technology in every shape: from web apps and backend services to 3D printers, music and games.
-If something can be built, tracked or automated with code, I've probably already opened an editor for it.
+```ts
+const gabriel = {
+  role: "Developer @ WakeComex",
+  stack: ["TypeScript", "React", "NestJS", "Python", "AWS", "Cloudflare"],
+  building: "Fylor: telemetria de filamento para impressão 3D",
+  motto: "Se não existe, eu construo.",
+};
+```
 
 ---
 
