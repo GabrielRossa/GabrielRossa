@@ -1,19 +1,12 @@
 # Gabriel Rossa ⚡
 
-**🇧🇷** Dev na **WakeComex**. Construo sistemas de ponta a ponta: APIs em NestJS, interfaces em React, automações em Python e infra na AWS e Cloudflare.
-Processo manual vira código. Ferramenta que não existe, eu construo.
+![Chronic Overthinker](https://img.shields.io/badge/Chronic_Overthinker-0d1117?style=for-the-badge&logo=probot&logoColor=white)
 
-**🇺🇸** Developer at **WakeComex**. I build systems end to end: NestJS APIs, React frontends, Python automation and infra on AWS and Cloudflare.
-Manual processes become code. Tools that don't exist get built.
+**🇧🇷** Dev full-stack na **WakeComex**: APIs em NestJS, front em React, automação em Python, deploy na AWS e Cloudflare.
+Fora da tela, o código vai pro mundo físico: impressão 3D, robótica, mecânica e visão computacional.
 
-```ts
-const gabriel = {
-  role: "Developer @ WakeComex",
-  stack: ["TypeScript", "React", "NestJS", "Python", "AWS", "Cloudflare"],
-  building: "Fylor: telemetria de filamento para impressão 3D",
-  motto: "Se não existe, eu construo.",
-};
-```
+**🇺🇸** Full-stack developer at **WakeComex**: NestJS APIs, React frontends, Python automation, shipping on AWS and Cloudflare.
+Off-screen, the code goes physical: 3D printing, robotics, mechanics and computer vision.
 
 ---
 
