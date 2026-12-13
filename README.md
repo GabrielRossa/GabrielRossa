@@ -13,7 +13,7 @@ Fora da tela, o código vai pro mundo físico: impressão 3D, robótica, mecâni
 
 | Projeto | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O que é · What it is&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|
-| [**Fylor**](https://github.com/GabrielRossa/Fylor)&nbsp;🔒 | Controle automático de filamento para impressoras Bambu Lab, via rede local e QR code<br><sub>Automatic filament tracking for Bambu Lab printers over LAN and QR codes</sub> |
+| [**Fylor**](https://gabrielrossa.com/apps/fylor)&nbsp;🔒 | Controle automático de filamento para impressoras Bambu Lab, via rede local e QR code<br><sub>Automatic filament tracking for Bambu Lab printers over LAN and QR codes</sub> |
 | **Criterium**&nbsp;🔒 | Hub de investimentos: importa extratos da B3 e sugere aportes por rebalanceamento<br><sub>Investment hub with B3 statement import and rebalancing</sub> |
 | **Gestão&nbsp;de&nbsp;Granja**&nbsp;🔒 | Operação diária de granjas integradas, multi-tenant (NestJS, React, Postgres)<br><sub>Daily operations system for poultry farms</sub> |
 | **Life&nbsp;Tracker**&nbsp;🔒 | Organizador de metas e revisão semanal, mobile-first (TanStack Start, React 19)<br><sub>Mobile-first goals and weekly review organizer</sub> |
