@@ -18,7 +18,6 @@ Fora da tela, o código vai pro mundo físico: impressão 3D, robótica, mecâni
 | **Gestão&nbsp;de&nbsp;Granja**&nbsp;🔒 | Operação diária de granjas integradas, multi-tenant (NestJS, React, Postgres)<br><sub>Daily operations system for poultry farms</sub> |
 | **Life&nbsp;Tracker**&nbsp;🔒 | Organizador de metas e revisão semanal, mobile-first (TanStack Start, React 19)<br><sub>Mobile-first goals and weekly review organizer</sub> |
 | [**gabrielrossa.com**](https://gabrielrossa.com)&nbsp;🔒 | Portfólio com vitrine de apps e um lab 3D em three.js<br><sub>Portfolio with app showcase and a three.js lab</sub> |
-| [**spotify&#8209;library&#8209;sync**](https://github.com/GabrielRossa/spotify-library-sync) | Sincroniza as pastas locais de um DJ com as playlists do Spotify<br><sub>Keeps a DJ's local folders in sync with Spotify</sub> |
 
 <sub>🔒 código privado · private source</sub>
 
