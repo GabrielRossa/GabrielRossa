@@ -14,11 +14,14 @@ Off-screen, the code goes physical: 3D printing, robotics, mechanics and compute
 
 | Projeto | O que é · What it is |
 |---|---|
-| [**Fylor**](https://github.com/GabrielRossa/Fylor) | Gerenciador de filamento para Bambu Lab A1 com consumo automático · Filament manager with automatic usage tracking |
+| [**Fylor**](https://github.com/GabrielRossa/Fylor) 🔒 | Lê as impressoras Bambu Lab pela rede local e desconta sozinho o consumo de cada rolo de filamento, identificado por QR code · Reads Bambu Lab printers over LAN and tracks every QR-tagged spool automatically |
+| **Criterium** 🔒 | Hub de investimentos: consolida a carteira a partir dos extratos da B3 e sugere aportes por rebalanceamento explicável · Investment hub with B3 statement import and explainable rebalancing |
+| **Gestão de Granja** 🔒 | Fechamento diário de granjas integradas: coleta, mortalidade e indicadores de postura, multi-tenant (NestJS, React, Postgres) · Daily operations system for poultry farms |
+| **Life Tracker** 🔒 | Organizador de áreas, metas e revisão semanal, mobile-first (TanStack Start, React 19, Drizzle) · Mobile-first personal life organizer |
+| [**gabrielrossa.com**](https://gabrielrossa.com) 🔒 | Portfólio com vitrine de apps e um Engineers Lab em three.js · Portfolio with app showcase and a three.js lab |
 | [**spotify-library-sync**](https://github.com/GabrielRossa/spotify-library-sync) | Sincroniza playlists do Spotify com pastas locais para DJs · Keeps a DJ's local folders in sync with Spotify |
-| [**message-system**](https://github.com/GabrielRossa/message-system) | Sistema de mensagens em microsserviços com NestJS, JWT e TypeORM · Messaging microservices |
-| [**AltN9dex**](https://github.com/GabrielRossa/AltN9dex) | Meu portfólio de fotografia e edições (React + Vite + Tailwind) · My photography portfolio |
-| [**life-tracker**](https://github.com/GabrielRossa/life-tracker) | Organizador pessoal de áreas, metas e revisão semanal, mobile-first (TanStack Start, React 19, Drizzle, Postgres) · Personal life organizer |
+
+<sub>🔒 código privado · private source</sub>
 
 ### 🛠️ Stack
 
