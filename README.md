@@ -18,7 +18,7 @@ Off-screen, the code goes physical: 3D printing, robotics, mechanics and compute
 | [**spotify-library-sync**](https://github.com/GabrielRossa/spotify-library-sync) | Sincroniza playlists do Spotify com pastas locais para DJs · Keeps a DJ's local folders in sync with Spotify |
 | [**message-system**](https://github.com/GabrielRossa/message-system) | Sistema de mensagens em microsserviços com NestJS, JWT e TypeORM · Messaging microservices |
 | [**AltN9dex**](https://github.com/GabrielRossa/AltN9dex) | Meu portfólio de fotografia e edições (React + Vite + Tailwind) · My photography portfolio |
-| [**setup-knit**](https://github.com/GabrielRossa/setup-knit) | Setup de jogo Roblox com Knit, Rojo e Wally · Roblox game setup |
+| [**life-tracker**](https://github.com/GabrielRossa/life-tracker) | Organizador pessoal de áreas, metas e revisão semanal, mobile-first (TanStack Start, React 19, Drizzle, Postgres) · Personal life organizer |
 
 ### 🛠️ Stack
 
