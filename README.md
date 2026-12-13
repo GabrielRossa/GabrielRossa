@@ -11,29 +11,14 @@ Fora da tela, o código vai pro mundo físico: impressão 3D, robótica, mecâni
 
 ### Projetos · Things I've built
 
-**[Fylor](https://github.com/GabrielRossa/Fylor)** 🔒<br>
-Controle automático de filamento para impressoras Bambu Lab, via rede local e QR code.<br>
-<sub>Automatic filament tracking for Bambu Lab printers over LAN and QR codes.</sub>
-
-**Criterium** 🔒<br>
-Hub de investimentos: importa extratos da B3 e sugere aportes por rebalanceamento.<br>
-<sub>Investment hub: imports B3 statements and suggests rebalancing contributions.</sub>
-
-**Gestão de Granja** 🔒<br>
-Sistema de operação diária para granjas integradas, multi-tenant. NestJS, React, Postgres.<br>
-<sub>Daily operations system for poultry farms, multi-tenant.</sub>
-
-**Life Tracker** 🔒<br>
-Organizador de metas e revisão semanal, mobile-first. TanStack Start, React 19, Drizzle.<br>
-<sub>Mobile-first goals and weekly review organizer.</sub>
-
-**[gabrielrossa.com](https://gabrielrossa.com)** 🔒<br>
-Portfólio com vitrine de apps e um lab 3D em three.js.<br>
-<sub>Portfolio with app showcase and a three.js lab.</sub>
-
-**[spotify-library-sync](https://github.com/GabrielRossa/spotify-library-sync)**<br>
-Mantém as pastas locais de um DJ sincronizadas com as playlists do Spotify.<br>
-<sub>Keeps a DJ's local folders in sync with Spotify playlists.</sub>
+| Projeto | O que é · What it is |
+|---|---|
+| [**Fylor**](https://github.com/GabrielRossa/Fylor)&nbsp;🔒 | Controle automático de filamento para impressoras Bambu Lab, via rede local e QR code<br><sub>Automatic filament tracking for Bambu Lab printers over LAN and QR codes</sub> |
+| **Criterium**&nbsp;🔒 | Hub de investimentos: importa extratos da B3 e sugere aportes por rebalanceamento<br><sub>Investment hub with B3 statement import and rebalancing</sub> |
+| **Gestão&nbsp;de&nbsp;Granja**&nbsp;🔒 | Operação diária de granjas integradas, multi-tenant (NestJS, React, Postgres)<br><sub>Daily operations system for poultry farms</sub> |
+| **Life&nbsp;Tracker**&nbsp;🔒 | Organizador de metas e revisão semanal, mobile-first (TanStack Start, React 19)<br><sub>Mobile-first goals and weekly review organizer</sub> |
+| [**gabrielrossa.com**](https://gabrielrossa.com)&nbsp;🔒 | Portfólio com vitrine de apps e um lab 3D em three.js<br><sub>Portfolio with app showcase and a three.js lab</sub> |
+| [**spotify&#8209;library&#8209;sync**](https://github.com/GabrielRossa/spotify-library-sync) | Sincroniza as pastas locais de um DJ com as playlists do Spotify<br><sub>Keeps a DJ's local folders in sync with Spotify</sub> |
 
 <sub>🔒 código privado · private source</sub>
 
